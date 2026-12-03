@@ -1,6 +1,6 @@
 # Anto426 Monet
 
-Wallpaper palette theme for Obsidian, based on [Minimal](https://github.com/kepano/obsidian-minimal) 9.1.1. Minimal's MIT license and attribution are retained. Supports Obsidian 1.13.0 and newer. The CSS contains optional selectors for 1.14 surfaces; these are ignored on older hosts.
+Wallpaper palette theme for Obsidian, based on [Minimal](https://github.com/kepano/obsidian-minimal) 9.1.4 (`6d260b4e`). Minimal's MIT license and attribution are retained. Supports Obsidian 1.13.0 and newer (verified on 1.15.1). The CSS contains optional selectors for 1.14+ surfaces; these are ignored on older hosts.
 
 `npm ci && npm run build` produces `theme.css`. The desktop installs `manifest.json` and `theme.css` in `.obsidian/themes/Anto426 Monet` and writes `anto426-palette.css` as an enabled CSS snippet. Notes, plugins and unrelated appearance preferences are preserved.
 
